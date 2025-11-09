@@ -1,0 +1,1453 @@
+/* ===============================
+   GeoVisionTech - style.css
+   Modern responsive theme
+================================= */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f9fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===============================
+   Header & Navigation
+================================= */
+header {
+    background: linear-gradient(90deg, #0077b6, #00b4d8);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+    position: relative;
+}
+
+header img {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: 80px;
+    height: auto;
+}
+
+nav {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #caf0f8;
+}
+
+.btn-register {
+    background-color: #90e0ef;
+    color: #023e8a;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-register:hover {
+    background-color: #48cae4;
+    color: #fff;
+}
+
+/* ===============================
+   Hero Section
+================================= */
+.hero {
+    background: url('../images/background.jpg') no-repeat center center/cover;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 1rem;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.hero-buttons .btn,
+.hero-buttons .btn-secondary {
+    display: inline-block;
+    padding: 0.8rem 1.6rem;
+    margin: 0.3rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn {
+    background: #00b4d8;
+    color: white;
+}
+
+.btn:hover {
+    background: #0077b6;
+}
+
+.btn-secondary {
+    background: white;
+    color: #0077b6;
+}
+
+.btn-secondary:hover {
+    background: #90e0ef;
+    color: #023e8a;
+}
+
+/* ===============================
+   About Section
+================================= */
+.about {
+    padding: 4rem 2rem;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.about .container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.about h2 {
+    color: #0077b6;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.about p {
+    color: #555;
+    font-size: 1.05rem;
+}
+
+/* ===============================
+   Top Courses Section
+================================= */
+.top-courses {
+    padding: 4rem 2rem;
+    background-color: #f0f9ff;
+}
+
+.top-courses h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #0077b6;
+    margin-bottom: 2rem;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.course-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.course-card img {
+    width: 200%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.course-card h3 {
+    color: #023e8a;
+    margin: 1rem 0 0.5rem;
+}
+
+.course-card p {
+    color: #555;
+    padding: 0 1rem 1rem;
+}
+
+.btn-small {
+    display: inline-block;
+    background-color: #00b4d8;
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.btn-small:hover {
+    background-color: #0077b6;
+}
+
+/* ===============================
+   Why Us Section
+================================= */
+.why-us {
+    padding: 4rem 2rem;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.why-us h2 {
+    color: #0077b6;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.feature {
+    background-color: #f0f9ff;
+    border-radius: 12px;
+    padding: 2rem 1.2rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+}
+
+.feature h3 {
+    color: #023e8a;
+    margin-bottom: 1rem;
+}
+
+/* ===============================
+   Footer
+================================= */
+footer {
+    background-color: #023e8a;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer .social-links a {
+    color: #90e0ef;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}
+
+footer .social-links a:hover {
+    color: #fff;
+}
+
+/* ===============================
+   Responsive Design
+================================= */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    header img {
+        position: static;
+        margin-top: 0.5rem;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+}
+/* ===============================
+   Courses Page Styling
+================================= */
+
+.intro {
+    text-align: center;
+    padding: 4rem 2rem 2rem;
+    background: linear-gradient(90deg, #00b4d8, #0077b6);
+    color: white;
+}
+
+.intro h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.intro p {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+    font-size: 1.1rem;
+}
+
+.add-course-btn {
+    background-color: #90e0ef;
+    color: #023e8a;
+    border: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.add-course-btn:hover {
+    background-color: #48cae4;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* ===============================
+   Courses Container
+================================= */
+
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.course-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.course-card figure {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.course-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.course-card:hover img {
+    transform: scale(1.05);
+}
+
+.course-info {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.course-info h2 {
+    color: #023e8a;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.course-info p {
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+}
+
+.details-btn {
+    display: inline-block;
+    background: #00b4d8;
+    color: white;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.details-btn:hover {
+    background: #0077b6;
+}
+
+/* ===============================
+   Video Lessons Section
+================================= */
+
+.video {
+    background-color: #f0f9ff;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.video h2 {
+    color: #0077b6;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.video p {
+    color: #444;
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+}
+
+.video article {
+    background: white;
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.video h3 {
+    color: #023e8a;
+    margin-bottom: 0.8rem;
+}
+
+.video p {
+    margin: 0.8rem 0;
+    color: #555;
+}
+
+.video a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: #0077b6;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.video a:hover {
+    color: #00b4d8;
+}
+
+/* Style for video player */
+.video video {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    outline: none;
+}
+
+/* ===============================
+   Responsive Design for Courses
+================================= */
+@media (max-width: 768px) {
+    .intro h1 {
+        font-size: 2rem;
+    }
+
+    .add-course-btn {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .course-info h2 {
+        font-size: 1.1rem;
+    }
+
+    .video article {
+        padding: 1.5rem;
+    }
+}
+/* ========== GLOBAL STYLES ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f8fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ========== HEADER ========== */
+header {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: #fff;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #ffdd00;
+}
+
+.btn-register {
+  background: #ffdd00;
+  color: #333 !important;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-register:hover {
+  background: #ffd000;
+  transform: scale(1.05);
+}
+
+/* ========== INTRO SECTION ========== */
+.intro {
+  text-align: center;
+  padding: 80px 20px 40px;
+  background: linear-gradient(to right, #caf0f8, #f0f9ff);
+}
+
+.intro h1 {
+  font-size: 2.4rem;
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  color: #444;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ========== RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #2c3e50;
+  background-color: #f8fafc;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* ========== HEADER ========== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffe45e;
+}
+
+.btn-register {
+  background: #ffe45e;
+  color: #333 !important;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-register:hover {
+  background: #ffd60a;
+  transform: scale(1.05);
+}
+
+/* ========== INTRO ========== */
+.intro {
+  text-align: center;
+  padding: 80px 20px 50px;
+  background: linear-gradient(to right, #e0f7fa, #f0f9ff);
+}
+
+.intro h1 {
+  font-size: 2.6rem;
+  color: #0077b6;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #2c3e50;
+  background-color: #f8fafc;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ====== HEADER ====== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffe45e;
+}
+
+.btn-register {
+  background: #ffe45e;
+  color: #333 !important;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-register:hover {
+  background: #ffd60a;
+  transform: scale(1.05);
+}
+
+/* ====== INTRO ====== */
+.intro {
+  text-align: center;
+  padding: 80px 20px 50px;
+  background: linear-gradient(to right, #e0f7fa, #f0f9ff);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.intro h1 {
+  font-size: 2.6rem;
+  color: #0077b6;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ====== SECTION PRINCIPALE DES INSTRUCTEURS ====== */
+.instructors-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  padding: 70px 80px;
+  background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+}
+
+/* ====== CARTE D’UN INSTRUCTEUR ====== */
+.instructor-card {
+  background: #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.instructor-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* ====== IMAGE ====== */
+.instructor-card img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.instructor-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ====== INFORMATIONS ====== */
+.instructor-info {
+  padding: 25px 20px 30px;
+}
+
+.instructor-info h2 {
+  font-size: 1.35rem;
+  color: #023e8a;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.instructor-info p {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.instructor-info .desc {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* ====== LIENS SOCIAUX ====== */
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.social-links li {
+  list-style: none;
+}
+
+.social-links img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: grayscale(50%);
+}
+
+.social-links img:hover {
+  transform: scale(1.2);
+  filter: grayscale(0);
+}
+
+/* ====== INTRO ====== */
+.intro {
+  text-align: center;
+  padding: 70px 30px 20px;
+  background: linear-gradient(135deg, #0077b6 0%, #00b4d8 100%);
+  color: white;
+}
+
+.intro h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.intro p {
+  font-size: 1.05rem;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #023e8a;
+  color: white;
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 992px) {
+  .instructors-container {
+    padding: 50px 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .intro h1 {
+    font-size: 2rem;
+  }
+
+  .intro p {
+    font-size: 1rem;
+  }
+
+  .instructor-card img {
+    height: 220px;
+  }
+
+  .instructors-container {
+    padding: 30px 20px;
+  }
+}
+/* ====== SECTION TITLES ====== */
+main {
+  background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+  padding: 60px 80px;
+  text-align: center;
+}
+
+main h1 {
+  font-size: 2.4rem;
+  color: #023e8a;
+  margin-bottom: 10px;
+}
+
+main p {
+  color: #555;
+  font-size: 1.05rem;
+  margin-bottom: 60px;
+}
+
+/* ====== TESTIMONIALS GRID ====== */
+.testimonials-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+  margin-bottom: 70px;
+}
+
+.testimonials-section h2 {
+  grid-column: 1 / -1;
+  font-size: 2rem;
+  color: #0077b6;
+  margin-bottom: 25px;
+}
+
+/* ====== TESTIMONIAL CARD ====== */
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-image img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 3px solid #00b4d8;
+  margin-bottom: 15px;
+}
+
+.card-content h3 {
+  color: #023e8a;
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.card-content p {
+  color: #555;
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.rating {
+  font-size: 1.2rem;
+  color: #ffb703;
+  margin-top: 10px;
+}
+
+/* ====== ADD REVIEW SECTION ====== */
+.add-review {
+  background: #f8fbff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  padding: 40px 30px;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.add-review h2 {
+  color: #0077b6;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  text-align: left;
+}
+
+.form-group label {
+  color: #023e8a;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #00b4d8;
+  box-shadow: 0 0 6px rgba(0, 180, 216, 0.3);
+  outline: none;
+}
+
+/* ====== STAR RATING STATIC ====== */
+#starRating span {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+#starRating span:hover {
+  transform: scale(1.2);
+}
+
+/* ====== SUBMIT BUTTON ====== */
+button[type="submit"] {
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #0077b6;
+  transform: scale(1.05);
+}
+
+/* ====== FOOTER ====== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #023e8a;
+  color: white;
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 768px) {
+  main {
+    padding: 50px 25px;
+  }
+
+  .testimonials-section {
+    gap: 25px;
+  }
+
+  .add-review {
+    padding: 30px 20px;
+  }
+}
+/* ============================
+   SECTION : Registration Form
+   ============================ */
+
+.registration {
+  background: linear-gradient(135deg, #f1f9ff, #e3f2fd);
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.registration .header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.registration .header h1 {
+  font-size: 2.3rem;
+  color: #023e8a;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.registration .header p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-top: 10px;
+}
+
+.register {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 40px 50px;
+  width: 100%;
+  max-width: 550px;
+  transition: all 0.3s ease;
+}
+
+.register:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Labels --- */
+.register label {
+  display: block;
+  font-weight: 600;
+  color: #023e8a;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+/* --- Inputs & Select --- */
+.register input[type="text"],
+.register input[type="email"],
+.register input[type="number"],
+.register input[type="password"],
+.register select,
+.register textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1.8px solid #b5d3f2;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.register input:focus,
+.register select:focus,
+.register textarea:focus {
+  border-color: #00b4d8;
+  outline: none;
+  background-color: #fff;
+  box-shadow: 0 0 6px rgba(0, 180, 216, 0.2);
+}
+
+/* --- Checkbox --- */
+.register input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #00b4d8;
+}
+
+.register a {
+  color: #00b4d8;
+  text-decoration: none;
+}
+
+.register a:hover {
+  text-decoration: underline;
+}
+
+/* --- Button --- */
+.register button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0096c7, #00b4d8);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.register button:hover {
+  background: linear-gradient(135deg, #00b4d8, #48cae4);
+  transform: translateY(-3px);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .register {
+    padding: 30px 25px;
+  }
+
+  .registration .header h1 {
+    font-size: 1.9rem;
+  }
+
+  .registration .header p {
+    font-size: 1rem;
+  }
+}
+/* ===============================
+   CONTACT PAGE - GeoVisionTech
+   =============================== */
+
+/* --- Global Layout --- */
+main {
+  padding: 60px 10%;
+  background: linear-gradient(135deg, #f0faff, #e3f2fd);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+main h1 {
+  color: #023e8a;
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+main p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+/* --- Send Message Form --- */
+.send-message {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 50px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  max-width: 700px;
+  margin: 0 auto 60px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.send-message:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+.send-message h2 {
+  color: #0096c7;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.send-message label {
+  display: block;
+  font-weight: 600;
+  color: #023e8a;
+  margin-bottom: 6px;
+}
+
+.send-message input,
+.send-message textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.8px solid #b5d3f2;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #fafafa;
+  transition: all 0.3s ease;
+  margin-bottom: 18px;
+}
+
+.send-message input:focus,
+.send-message textarea:focus {
+  border-color: #00b4d8;
+  background-color: #fff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 180, 216, 0.25);
+}
+
+/* --- Submit Button --- */
+.send-message button {
+  display: block;
+  width: 100%;
+  background: linear-gradient(135deg, #00b4d8, #0096c7);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.send-message button:hover {
+  background: linear-gradient(135deg, #0096c7, #48cae4);
+  transform: translateY(-3px);
+}
+
+/* --- Social / Contact Info --- */
+.social {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  max-width: 700px;
+  margin: 0 auto 60px;
+  transition: all 0.3s ease;
+}
+
+.social:hover {
+  transform: translateY(-5px);
+}
+
+.social h2 {
+  color: #0096c7;
+  margin-bottom: 20px;
+  font-size: 1.7rem;
+}
+
+.social p {
+  font-size: 1rem;
+  color: #444;
+  margin: 10px 0;
+}
+
+/* --- Google Map --- */
+.locate {
+  text-align: center;
+}
+
+.locate h2 {
+  color: #0096c7;
+  margin-bottom: 20px;
+}
+
+.locate iframe {
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  max-width: 100%;
+}
+
+/* --- Footer --- */
+footer {
+  background: #023e8a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+  font-size: 0.9rem;
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.1);
+}
+
+footer .social-links {
+  margin-top: 8px;
+}
+
+footer .social-links a {
+  color: #90e0ef;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: color 0.3s ease;
+}
+
+footer .social-links a:hover {
+  color: #fff;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  main {
+    padding: 40px 20px;
+  }
+
+  .send-message,
+  .social {
+    padding: 25px;
+  }
+
+  .send-message h2,
+  .social h2 {
+    font-size: 1.5rem;
+  }
+
+  main h1 {
+    font-size: 2rem;
+  }
+
+  main p {
+    font-size: 1rem;
+  }
+}

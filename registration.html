@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoVisionTech | Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Header-->
+   <header>
+        <nav>
+            <div class="logo">GeoVisionTech</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="instructors.html">Instructors</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="registration.html" class="btn-register">Register</a></li>
+            </ul>
+        </nav>
+        <img src="images/logo1.png" alt="GeoVisionTechLogo">
+    </header>
+
+    <main class="registration">
+        <section class="intro">
+            <div class="header">
+                <h1>Student Registration Form</h1>
+                <p>Join GeoVisionTech and start your learning journey today!</p>
+            </div>
+        </section>
+        <section class="registration">
+            <div class="register">
+                <form action="#" method="post">
+                    <label for="fullname">Your Full Name:</label><br>
+                    <input type="text" name="fullname" id="fullname" placeholder="Your Name" required><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" name="email" id="email" placeholder="example@example.com" required><br>
+
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="number" name="phone" id="phone" placeholder="+2130666555444" required><br>
+
+                    <label for="password">Password:</label><br>
+                    <input type="password" name="password" id="password" placeholder="Create a password" required><br>
+
+                    <label for="course">Select Your Course:</label><br>
+                    <select name="course" id="course" required>
+                        <option value="">-- Choose a Course --</option>
+                        <option value="">Introduction to GIS</option>
+                        <option value="">Remote Sensing Basics</option>
+                        <option value="">Web Mapping with Leaflet</option>
+                        <option value="">Spatial Data Analysis</option>
+                    </select><br>
+
+                    <input type="checkbox" name="terms" id="terms">I agree to the <a href="#">terms and conditions</a>.</label><br>
+                    
+
+                    <button type="submit">Register Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2025 GeoVisionTech. All rights reserved.</p>
+    </footer>
+</body>
+</html>
